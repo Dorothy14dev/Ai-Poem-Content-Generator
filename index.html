@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="src/styles.css" />
+
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/typewriter-effect@3/dist/core.js"></script>
+
+    <title>AI Content Generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1> AI Content Generator</h1>
+        
+      <main>
+        <div class="form-container">
+          <form id="content-generator-form">
+            <input
+              id="user-instructions"
+              type="text"
+              placeholder="Enter the topic or personal instructions"
+              autofocus
+              required
+              autocomplete="off"
+              class="instructions"
+            />
+            <input type="submit" value="Generate" class="submit-button" />
+          </form>
+
+          <div class="hint">
+            i.e: poems, jokes, recipes, quotes, travel destinations, baby names,
+            etc.
+          </div>
+        </div>
+
+        <div class="content hidden" id="content"></div>
+      </main>
+
+      <footer>
+        <span class="footnote">This project was coded by</span>
+        <a href="https://github.com/Dorothy14dev" target="_blank"
+          >Dorothy Ngosohna Sohna</a
+        >,
+
+        <span class="footnote">is</span>
+        <a
+          href="https://github.com/Dorothy14dev/AIpoemgeneratorAPIINEGRATION"
+          target="_blank"
+          >Open Sourced on GitHub</a
+        >
+
+        <span class="footnote"> and </span>
+        <a
+          href="https://ai-poemgeneratorapiintegration.netlify.app/"
+          target="_blank"
+          >hosted on Netlify</a
+        >
+      </footer>
+    </div>
+    <script src="src/index.js"></script>
+  </body>
+</html>
