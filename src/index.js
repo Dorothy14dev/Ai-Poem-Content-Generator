@@ -23,7 +23,7 @@ function generateContent(event) {
 
   contentElement.classList.remove("hidden");
 
-  contentElement.innerHTML = `<div class="loading">⌛Generating content about ${instructionsInput.value}</div>;
+  contentElement.innerHTML = `<div class="loading">⌛Generating content about ${instructionsInput.value}</div>`;
 
   console.log("Generating content");
   console.log("Prompt:", prompt);
